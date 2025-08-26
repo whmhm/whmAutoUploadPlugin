@@ -1,0 +1,32 @@
+{
+  "name": "autouploadplugin",
+  "version": "1.0.0",
+  "description": "静态文件自动上传",
+  "keywords": [
+    "auto-upload",
+    "static"
+  ],
+  "homepage": "https://github.com/whmhm/whmAutoUploadPlugin#readme",
+  "bugs": {
+    "url": "https://github.com/whmhm/whmAutoUploadPlugin/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/whmhm/whmAutoUploadPlugin.git"
+  },
+  "license": "ISC",
+  "author": "whm",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "build": "webpack",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "html-webpack-plugin": "^5.6.4",
+    "node-ssh": "^13.2.1",
+    "path": "^0.12.7",
+    "webpack": "^5.101.3",
+    "webpack-cli": "^6.0.1"
+  }
+}
